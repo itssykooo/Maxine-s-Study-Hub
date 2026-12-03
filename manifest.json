@@ -1,0 +1,9 @@
+{
+  "name": "Maxine's Study Hub",
+  "short_name": "Study Hub",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff7fb",
+  "theme_color": "#f7a8c9",
+  "description": "A personal Year 10 GCSE study planner"
+}
